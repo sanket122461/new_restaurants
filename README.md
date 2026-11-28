@@ -1,7 +1,5 @@
 
-  # Restaurant website design
 
-  This is a code bundle for Restaurant website design. The original project is available at https://www.figma.com/design/dRyVjj8wB6Pq1elcKQTxsK/Restaurant-website-design.
 
   ## Running the code
 
